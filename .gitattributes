@@ -1,2 +1,2 @@
 *.html linguist-detectable=false
-templates/* linguist-detectable=false
+*.html linguist-vendored=true
